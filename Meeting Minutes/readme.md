@@ -1,1 +1,1 @@
-This folder will contain our scanned, handwritten meeting minutes.
+This folder contains our scanned, handwritten meeting minutes.
